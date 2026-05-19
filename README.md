@@ -20,6 +20,23 @@ Shishu-Sneh is an Android Studio project for a baby's first year healthcare guid
 3. Run the `app` configuration on an emulator or Android phone.
 4. On Android 13+, allow notifications so vaccine reminders can appear.
 
+## GitHub upload notes
+
+Push the project root folder, not only the `app` folder. The project root is the folder that contains `settings.gradle`, `build.gradle`, `gradlew`, `gradlew.bat`, and the `app` directory.
+
+Do not upload generated folders such as `.gradle`, `.idea`, `.kotlin`, `build`, `app/build`, or `local.properties`. They are ignored by `.gitignore`.
+
+Useful commands from the project root:
+
+```bash
+git init
+git add .
+git commit -m "Initial Shishu-Sneh Android app"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git push -u origin main
+```
+
 ## Technical stack
 
 - Kotlin Android app
